@@ -1,16 +1,65 @@
-## Hi there 👋
 
-<!--
-**s4bbeee/s4bbeee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ==================== BANNER ==================== -->
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/banner.webp" width="100%" alt="s4bbeee's banner"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- ==================== ABOUT ME ==================== -->
+
+<h2>⌨️ About Me</h2>
+
+<table>
+<tr>
+<td width="56%" valign="middle">
+
+<pre><code class="language-python">
+sabih = {
+    "role": "Computing student",
+
+    "interests": [
+        "Programming",
+        "Cybersecurity",
+        "Gaming",
+        "Film & cinema"
+    ],
+
+    "working_with": [
+        "Python",
+        "Bash" , 
+        "Lua" ,
+        "Java" ,
+        "C++" ,
+    ],
+
+    "currently_exploring": [
+        "Algorithms & data structures",
+        "Software development",
+        "Information Security",
+        "Computer systems"
+    ],
+
+    "goal": "Learn by building."
+}
+</code></pre>
+
+</td>
+
+<td width="44%" align="center" valign="middle">
+  <img src="assets/schrodingers-cat.webp"
+       width="100%"
+       alt="Schrodinger's cat thought experiment"/>
+</td>
+</tr>
+</table>
+
+<hr/>
+
+<!-- ==================== QUOTE ==================== -->
+
+<blockquote align="center">
+  <p><em>
+    "The limits of my language mean the limits of my world."
+  </em></p>
+  <p>— Ludwig Wittgenstein</p>
+</blockquote>

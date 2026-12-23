@@ -56,7 +56,6 @@ s4bbeee = {
 <hr/>
 
 <!-- ==================== QUOTE ==================== -->
-
 <blockquote align="center">
   <p><em>
     "The limits of my language mean the limits of my world."

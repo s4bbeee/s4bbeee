@@ -14,7 +14,7 @@
 <td width="56%" valign="middle">
 
 <pre><code class="language-python">
-sabih = {
+s4bbeee = {
     "role": "Computing student",
 
     "interests": [

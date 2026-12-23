@@ -2,7 +2,7 @@
 <!-- ==================== BANNER ==================== -->
 
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="s4bbeee's banner"/>
+  <img src="banner.webp" width="100%" alt="s4bbeee's banner"/>
 </p>
 
 <!-- ==================== ABOUT ME ==================== -->
@@ -46,7 +46,7 @@ s4bbeee = {
 </td>
 
 <td width="44%" align="center" valign="middle">
-  <img src="assets/schrodingers-cat.webp"
+  <img src="schrodingers-cat.webp"
        width="100%"
        alt="Schrodinger's cat thought experiment"/>
 </td>

@@ -2,7 +2,7 @@
 <!-- ==================== BANNER ==================== -->
 
 <p align="center">
-  <img src="banner.webp" width="100%" alt="s4bbeee's banner"/>
+  <img src="banner.png" width="100%" alt="s4bbeee's banner"/>
 </p>
 
 <!-- ==================== ABOUT ME ==================== -->

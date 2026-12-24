@@ -19,7 +19,6 @@ s4bbeee = {
 
     "interests": [
         "Programming",
-        "Cybersecurity",
         "Gaming",
         "Film & cinema"
     ],

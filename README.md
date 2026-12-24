@@ -34,7 +34,6 @@ s4bbeee = {
     "currently_exploring": [
         "Algorithms & data structures",
         "Software development",
-        "Information Security",
         "Computer systems"
     ],
 
